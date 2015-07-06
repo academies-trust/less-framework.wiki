@@ -19,22 +19,22 @@ The CSS classes for these are as follows:
 * .text-button
 
 
-## Helper Classes
+# Helper Classes
 
-### Colours
-#### Dark
+## Colours
+### Dark
 * .dark-text-primary
 * .dark-text-secondary
 * .dark-text-disabled
 * .dark-text-dividers
 
-#### Light
+### Light
 * .light-text-primary
 * .light-text-secondary
 * .light-text-disabled
 * .light-text-dividers
 
-#### Other
+### Other
 * .text-primary
 * .text-accent
 * .text-success
@@ -42,14 +42,14 @@ The CSS classes for these are as follows:
 * .text-warning
 * .text-urgent
 
-### Alignment
+## Alignment
 * .text-center
 * .text-left
 * .text-right
 * .text-justify
 * .text-nowrap
 
-### Transformations
+## Transformations
 * .text-lowercase
 * .text-uppercase
 * .text-capitalize
