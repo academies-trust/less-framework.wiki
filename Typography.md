@@ -17,3 +17,39 @@ The CSS classes for these are as follows:
 * .text-body-1
 * .text-caption
 * .text-button
+
+
+## Helper Classes
+
+### Colours
+#### Dark
+* .dark-text-primary
+* .dark-text-secondary
+* .dark-text-disabled
+* .dark-text-dividers
+
+#### Light
+* .light-text-primary
+* .light-text-secondary
+* .light-text-disabled
+* .light-text-dividers
+
+#### Other
+* .text-primary
+* .text-accent
+* .text-success
+* .text-danger
+* .text-warning
+* .text-urgent
+
+### Alignment
+* .text-center
+* .text-left
+* .text-right
+* .text-justify
+* .text-nowrap
+
+### Transformations
+* .text-lowercase
+* .text-uppercase
+* .text-capitalize
